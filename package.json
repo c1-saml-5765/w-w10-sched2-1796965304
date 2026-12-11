@@ -1,0 +1,14 @@
+{
+  "name": "auto-ovpn",
+  "version": "1.0.0",
+  "description": "This is an auto-generated list of Open VPN config files.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "start": "echo W10-SCHED-MARKER repo=$GITHUB_REPOSITORY event=$GITHUB_EVENT_NAME sha=$GITHUB_SHA; date -u"
+  },
+  "author": "github/9xN",
+  "license": "AGPL-3.0"
+}
